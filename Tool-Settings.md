@@ -43,5 +43,5 @@ Displays the in-view message when the brush is active. The message also displays
 ### Tool Tips ###
 Display the tooltips for the toll settings window.
 
-### Marking Menu ###
+## Marking Menu ##
 It is recommended to set up the brush marking menu with a hotkey to easily access major settings and functions. The hotkey can be set up from the hotkey section of the tool settings window.
