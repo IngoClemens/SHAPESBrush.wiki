@@ -1,6 +1,6 @@
 **3.1.1 (2020-08-24)**
 
-*Changed the settings for controlling the undersampling from environment to Maya preference variables (SHAPESBrushUndersamplingAdjust and SHAPESBrushUndersamplingPull).
+* Changed the settings for controlling the undersampling from environment to Maya preference variables (SHAPESBrushUndersamplingAdjust and SHAPESBrushUndersamplingPull).
 
 **3.1.0 (2020-08-21)**
 * Re-introduced support for the legacy viewport.
