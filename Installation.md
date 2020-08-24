@@ -1,17 +1,9 @@
 All files of the toolset are combined as a module. This allows for an easy installation and keeps all necessary files in one location.
 
-To install run the installer for your platform and follow the instructions.
-* **Linux**: install_linux.desktop
-* **macOS**: install_macOS.command
-* **Windows**: install_win.bat
-
+To install unzip the download and drag the provided dragDropInstaller.py in the main Maya window.
 Depending on the type of chosen installation all files will be created and placed automatically.
 Also a log file will be created documenting the installation.
 
+If you need help during the installation see the included installation guide which can also be opened from the installer window.
+
 After the installation restart Maya. The **Modify menu** in the main menu bar now contains the menu item **SHAPES Brush Tool**.
-
-## Uninstall ##
-To uninstall run the installer script again and choose _Uninstall_.
-
-## Advanced ##
-More info about the moduleInstaller and the installation process can be found on the [moduleInstaller on GitHub](https://github.com/IngoClemens/moduleInstaller) page.
